@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ゴールドポイントカードアプリを開く</title>
-<script>
-function openGoldPointCard() {
-    window.location.href = "goldpoint://";
-    setTimeout(function() {
-        window.location.href = "https://www.yodobashi.com/ec/support/member/pointservice/gold/about/iphone/index.html";
-    }, 2000);
-}
-</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ゴールドポイントカードアプリを開く</title>
+    <script>
+        function openGoldPointCard() {
+            window.location.href = "gpc://";
+            setTimeout(function() {
+                window.location.href = "https://www.yodobashi.com/ec/support/member/pointservice/gold/about/iphone/index.html";
+            }, 2000);
+        }
+    </script>
 </head>
 <body style="text-align:center; margin-top:50px; font-family:sans-serif;">
-<h1>ゴールドポイントカードアプリを開く</h1>
-<button onclick="openGoldPointCard()" style="font-size:20px; padding:15px 30px; background-color:#FF0000; color:#fff; border:none; border-radius:5px; cursor:pointer;">
-    Tapして開く
-</button>
-<p>スマホでこのボタンをタップするとゴールドポイントカードアプリが開きます。<br>アプリが無い場合は公式サイトに飛びます。</p>
+    <h1>ゴールドポイントカードアプリを開く</h1>
+    <button onclick="openGoldPointCard()" style="font-size:20px; padding:15px 30px; background-color:#FF0000; color:#fff; border:none; border-radius:5px; cursor:pointer;">
+        Tapして開く
+    </button>
+    <p>スマホでこのボタンをタップするとゴールドポイントカードアプリが開きます。<br>アプリが無い場合は公式サイトに飛びます。</p>
 </body>
 </html>
